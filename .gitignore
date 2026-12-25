@@ -1,0 +1,8 @@
+# local ignores - pekkmaki61
+*.swo
+.cache/
+.direnv/
+build/
+*.swp
+.DS_Store
+*.local
